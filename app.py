@@ -1,5 +1,13 @@
 import streamlit as st
-st.title("conversor de temperatura")
-celsius = st.number_input("grados Celsius")
-fahrenheit = celsius * 9 / 5 + 32
-st.write(f"{celsius} c° con {fahrenheit} °F")
+
+st.title("Conversor de temperatura")
+
+modo = st.radio("Convertir de:", ["Celsius a Fahrenheit", "Fahrenheit a Celsius"])
+valor = st.number_input("Valor")
+
+if modo == "Celsius a Fahrenheit":
+    resultado = valor * 9 / 5 + 32
+    st.write(f"{valor} °C son {resultado} °F")
+else:
+    resultado = (valor - 32) * 5 / 9
+    st.write(f"{valor} °F son {resultado} °c")
