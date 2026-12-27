@@ -7,7 +7,10 @@ valor = st.number_input("Valor")
 
 if modo == "Celsius a Fahrenheit":
     resultado = valor * 9 / 5 + 32
-    st.write(f"{valor} °C son {resultado,2} °F")
+    st.success(f"***{round(resultado,2)}°F***")
+    st.caption(f"{valor} C° convertidor farenheit")
+
 else:
     resultado = (valor - 32) * 5 / 9
-    st.write(f"{valor} °F son {resultado,2} °c")
+    st.success(f"***{round(resultado,2)}°C***")
+    st.caption(f"{valor} F° convertidor celsius")
