@@ -2,7 +2,10 @@ import streamlit as st
 
 st.title("Conversor de temperatura")
 
-modo = st.radio("Convertir de:", ["Celsius a Fahrenheit", "Fahrenheit a Celsius"])
+modo = st.radio("Convertir de:", ["Celsius a Fahrenheit", "Fahrenheit a Celsius",
+                                  "kelvin a celsius",
+                                  "Fahrenheit a celsius",
+                                  ])
 valor = st.number_input("Valor")
 
 if modo == "Celsius a Fahrenheit":
