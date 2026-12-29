@@ -1,2 +1,2 @@
-#requerimientos
+
 streamlit
